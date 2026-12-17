@@ -1,711 +1,1852 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tôn Thất Nam Giao — CV</title>
-  <meta name="description" content="CV - Tôn Thất Nam Giao - IT Developer" />
+  <title>Tôn Thất Nam Giao — Curriculum Vitae</title>
+  <meta name="description"
+    content="Curriculum Vitae of Tôn Thất Nam Giao — Software Engineer specializing in Mobile (Flutter), Full-Stack Web, Backend, OCR & AI Agent Automation, and AI/STEM Education." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
   <style>
-    :root {
-      --bg: #0b1220;
-      /* Navy-ink background */
-      --card: rgba(255, 255, 255, 0.08);
-      --card-strong: rgba(255, 255, 255, 0.12);
-      --text: #eaf2ff;
-      --text-dim: #b8c4e0;
-      --brand: #7c8cff;
-      /* Indigo accent - primary brand color */
-      --brand-2: #e38dfc;
-      /* Magenta accent - secondary brand color */
-      --brand-3: #8be9a0;
-      /* Green accent - tertiary brand color */
-      --ok: #8be9a0;
-      --muted: #94a3b8;
-      --shadow: 0 12px 40px rgba(0, 0, 0, .35);
-      --radius: 16px;
-      --radius-sm: 12px;
-      --maxw: 1080px;
+    :root,
+    [data-theme="light"] {
+      --outer-bg: #eef2f7;
+      --outer-glow-1: rgba(79, 70, 229, 0.10);
+      --outer-glow-2: rgba(6, 182, 212, 0.08);
+      --sheet-bg: #ffffff;
+      --surface: #f8fafc;
+      --surface-hover: #f1f5f9;
+      --project-bg: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --muted: #64748b;
+      --accent: #4f46e5;
+      --accent-2: #7c3aed;
+      --teal: #0d9488;
+      --accent-soft: rgba(79, 70, 229, 0.09);
+      --accent-border: rgba(79, 70, 229, 0.24);
+      --violet-soft: rgba(124, 58, 237, 0.09);
+      --violet-border: rgba(124, 58, 237, 0.24);
+      --teal-soft: rgba(13, 148, 136, 0.09);
+      --teal-border: rgba(13, 148, 136, 0.26);
+      --amber-soft: rgba(217, 119, 6, 0.09);
+      --amber-border: rgba(217, 119, 6, 0.26);
+      --amber-ink: #b45309;
+      --sky-soft: rgba(2, 132, 199, 0.09);
+      --sky-border: rgba(2, 132, 199, 0.24);
+      --sky-ink: #0369a1;
+      --slate-soft: rgba(71, 85, 105, 0.08);
+      --slate-border: rgba(71, 85, 105, 0.22);
+      --rail: #e2e8f0;
+      --toolbar-bg: rgba(255, 255, 255, 0.88);
+      --shadow-sheet:
+        0 1px 2px rgba(15, 23, 42, 0.04),
+        0 12px 32px rgba(15, 23, 42, 0.08),
+        0 24px 64px rgba(15, 23, 42, 0.05);
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
     }
 
-    /* Reset lite */
-    * {
+    [data-theme="dark"] {
+      --outer-bg: #090e1a;
+      --outer-glow-1: rgba(129, 140, 248, 0.14);
+      --outer-glow-2: rgba(52, 211, 153, 0.08);
+      --sheet-bg: #0f172a;
+      --surface: #162033;
+      --surface-hover: #1b2840;
+      --project-bg: rgba(15, 23, 42, 0.68);
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --ink: #e2e8f0;
+      --ink-secondary: #cbd5e1;
+      --muted: #94a3b8;
+      --accent: #818cf8;
+      --accent-2: #c084fc;
+      --teal: #34d399;
+      --accent-soft: rgba(129, 140, 248, 0.14);
+      --accent-border: rgba(129, 140, 248, 0.34);
+      --violet-soft: rgba(192, 132, 252, 0.14);
+      --violet-border: rgba(192, 132, 252, 0.34);
+      --teal-soft: rgba(52, 211, 153, 0.14);
+      --teal-border: rgba(52, 211, 153, 0.34);
+      --amber-soft: rgba(251, 191, 36, 0.13);
+      --amber-border: rgba(251, 191, 36, 0.32);
+      --amber-ink: #fbbf24;
+      --sky-soft: rgba(56, 189, 248, 0.13);
+      --sky-border: rgba(56, 189, 248, 0.32);
+      --sky-ink: #38bdf8;
+      --slate-soft: rgba(148, 163, 184, 0.13);
+      --slate-border: rgba(148, 163, 184, 0.28);
+      --rail: rgba(148, 163, 184, 0.22);
+      --toolbar-bg: rgba(15, 23, 42, 0.86);
+      --shadow-sheet:
+        0 18px 50px rgba(0, 0, 0, 0.52),
+        0 0 0 1px rgba(148, 163, 184, 0.12);
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
     }
 
-    html,
-    body {
-      height: 100%;
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
       margin: 0;
-      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color: var(--text);
-      background: var(--bg);
-      overflow-x: hidden;
+      padding: 24px 16px 56px;
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.58;
+      color: var(--ink);
+      background-color: var(--outer-bg);
+      background-image:
+        radial-gradient(950px 520px at 12% 0%, var(--outer-glow-1), transparent 65%),
+        radial-gradient(850px 480px at 92% 14%, var(--outer-glow-2), transparent 65%);
+      transition: background-color 0.25s ease, color 0.25s ease;
+      -webkit-font-smoothing: antialiased;
     }
 
-    /* ---------- Background Canvas (JS draws here) ---------- */
-    #bg-canvas {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      background: radial-gradient(1200px 800px at 20% -10%, rgba(124, 140, 255, .16), transparent 60%),
-        radial-gradient(900px 600px at 110% 20%, rgba(227, 141, 252, .12), transparent 60%),
-        radial-gradient(1000px 700px at 30% 120%, rgba(139, 233, 160, .10), transparent 60%),
-        radial-gradient(800px 500px at 80% 80%, rgba(148, 163, 184, .08), transparent 60%);
-      filter: saturate(110%);
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.15s ease, opacity 0.15s ease;
     }
 
-    /* ---------- Page Shell ---------- */
-    .wrap {
-      position: relative;
-      z-index: 1;
-      max-width: var(--maxw);
-      margin: 64px auto;
-      padding: 0 20px;
+    a:hover {
+      text-decoration: underline;
     }
 
-    header.hero {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-      background: linear-gradient(180deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, .06));
-      border: 1px solid rgba(255, 255, 255, .12);
-      backdrop-filter: blur(8px);
-      padding: 28px;
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     }
 
-    .hero__top {
+    /* ===== Floating Top Toolbar ===== */
+    .toolbar-wrap {
+      max-width: 1060px;
+      margin: 0 auto 14px;
       display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
+      justify-content: flex-end;
+      position: sticky;
+      top: 12px;
+      z-index: 30;
+      pointer-events: none;
     }
 
-    .hero__identity {
+    .toolbar {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 999px;
+      background: var(--toolbar-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.10);
+    }
+
+    .seg {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px;
+    }
+
+    .seg button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .seg button.active {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(79, 70, 229, 0.30);
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tool-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .tool-btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+    }
+
+    .tool-btn.primary:hover {
+      filter: brightness(1.06);
+    }
+
+    .tool-btn svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    /* ===== Main CV Sheet ===== */
+    .cv-sheet {
+      position: relative;
+      max-width: 1060px;
+      margin: 0 auto;
+      background: var(--sheet-bg);
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sheet);
+      overflow: hidden;
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .cv-sheet::before {
+      content: "";
+      display: block;
+      height: 6px;
+      width: 100%;
+      background: linear-gradient(90deg, #4f46e5 0%, #7c3aed 52%, #06b6d4 100%);
+    }
+
+    .cv-inner {
+      padding: 32px 34px 28px;
+    }
+
+    /* ===== Hero Header ===== */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-top {
       display: flex;
       align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .avatar-ring {
+      flex-shrink: 0;
+      padding: 3px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #4f46e5, #7c3aed, #06b6d4);
+      box-shadow: 0 10px 24px rgba(79, 70, 229, 0.20);
     }
 
     .avatar {
-      width: 110px;
-      height: 110px;
+      display: block;
+      width: 108px;
+      height: 108px;
       border-radius: 50%;
       object-fit: cover;
-      border: 2px solid rgba(255, 255, 255, .35);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
+      border: 3px solid var(--sheet-bg);
+      background: var(--surface);
+    }
+
+    .hero-identity {
+      flex: 1;
+      min-width: 0;
     }
 
     .name {
+      margin: 0;
+      font-size: clamp(24px, 3.4vw, 33px);
       font-weight: 800;
-      font-size: clamp(26px, 4vw, 36px);
-      letter-spacing: .2px;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--ink);
     }
 
-    .role {
-      color: var(--text-dim);
-      font-size: clamp(14px, 1.6vw, 16px);
+    .headline {
+      margin: 6px 0 0;
+      font-size: clamp(14px, 1.7vw, 16px);
+      font-weight: 600;
+      color: var(--accent);
     }
 
-    .contact {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      color: var(--text-dim);
-      font-size: 14px;
-    }
-
-    .pill {
-      background: var(--card);
-      border: 1px solid rgba(255, 255, 255, .10);
-      padding: 8px 12px;
-      border-radius: 999px;
-    }
-
-    .contact a {
-      color: var(--text);
-      text-decoration: none;
-      border-bottom: 1px dashed rgba(255, 255, 255, .25);
-    }
-
-    .contact a:hover {
-      color: #fff;
-      border-bottom-color: transparent;
-    }
-
-    /* ---------- Grid: left: summary/skills | right: experience/edu ---------- */
-    .grid {
-      display: grid;
-      grid-template-columns: 320px 1fr;
-      gap: 24px;
-      margin-top: 24px;
-    }
-
-    @media (max-width: 900px) {
-      .grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero__top {
-        align-items: center;
-      }
-    }
-
-    /* ---------- Cards ---------- */
-    .card {
-      background: var(--card);
-      border: 1px solid rgba(255, 255, 255, .10);
-      border-radius: var(--radius);
-      padding: 20px;
-      box-shadow: var(--shadow);
-    }
-
-    .card:hover {
-      border-color: rgba(255, 255, 255, .18);
-    }
-
-    .section-title {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 14px;
-    }
-
-    .section-title h2 {
-      margin: 0;
-      font-size: 15px;
-      letter-spacing: .14em;
-      text-transform: uppercase;
+    .tagline {
+      margin: 6px 0 0;
+      font-size: 13.5px;
       color: var(--muted);
+      max-width: 68ch;
     }
 
-    .rule {
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .18), transparent);
-      margin: 10px 0 2px;
-    }
-
-    /* ---------- Summary ---------- */
-    .summary p {
-      margin: 0;
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    /* ---------- Skills ---------- */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-
-    .skill-group h3 {
-      margin: 0 0 6px;
-      font-size: 13px;
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      color: var(--brand);
-    }
-
-    /* Different colors for each skill category */
-    .skill-group:nth-child(1) h3 {
-      color: var(--brand);
-    }
-
-    /* Programming - Indigo */
-    .skill-group:nth-child(2) h3 {
-      color: var(--brand-2);
-    }
-
-    /* Mobile Development - Magenta */
-    .skill-group:nth-child(3) h3 {
-      color: var(--brand-3);
-    }
-
-    /* Web Development - Green */
-    .skill-group:nth-child(4) h3 {
-      color: var(--muted);
-    }
-
-    /* Tools & Workflow - Muted */
-
-    .tags {
+    .contact-row {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }
 
+    .contact-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      line-height: 1.3;
+    }
+
+    .contact-chip svg {
+      width: 14px;
+      height: 14px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .contact-chip a {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    /* Key Highlights Strip */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .metric-pill {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 10px 13px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .metric-val {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .metric-val.accent {
+      color: var(--accent);
+    }
+
+    .metric-val.teal {
+      color: var(--teal);
+    }
+
+    .metric-lbl {
+      font-size: 11.5px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+
+    /* ===== Main Two-Column Grid ===== */
+    .cv-grid {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 28px;
+      margin-top: 24px;
+      align-items: start;
+    }
+
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .main-col {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      min-width: 0;
+    }
+
+    /* Section Headers */
+    .sec-head {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sec-head svg {
+      width: 16px;
+      height: 16px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .sec-head h2 {
+      margin: 0;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* Sidebar Cards */
+    .side-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .summary-text {
+      margin: 0;
+      font-size: 13.3px;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+    }
+
+    /* Skills */
+    .skills-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .skill-group h3 {
+      margin: 0 0 7px;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .skill-group.c-indigo h3 { color: var(--accent); }
+    .skill-group.c-violet h3 { color: var(--accent-2); }
+    .skill-group.c-teal h3 { color: var(--teal); }
+    .skill-group.c-sky h3 { color: var(--sky-ink); }
+    .skill-group.c-amber h3 { color: var(--amber-ink); }
+    .skill-group.c-slate h3 { color: var(--muted); }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
     .tag {
-      font-size: 13px;
-      color: var(--text);
-      background: linear-gradient(180deg, rgba(124, 140, 255, .18), rgba(124, 140, 255, .08));
-      border: 1px solid rgba(124, 140, 255, .35);
-      padding: 6px 10px;
-      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.3;
+      padding: 4px 9px;
+      border-radius: 8px;
+      color: var(--ink);
+      border: 1px solid transparent;
     }
 
-    .tag.dim {
-      background: linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .05));
-      border-color: rgba(255, 255, 255, .18);
-      color: var(--text-dim);
-    }
+    .c-indigo .tag { background: var(--accent-soft); border-color: var(--accent-border); }
+    .c-violet .tag { background: var(--violet-soft); border-color: var(--violet-border); }
+    .c-teal .tag { background: var(--teal-soft); border-color: var(--teal-border); }
+    .c-sky .tag { background: var(--sky-soft); border-color: var(--sky-border); }
+    .c-amber .tag { background: var(--amber-soft); border-color: var(--amber-border); }
+    .c-slate .tag { background: var(--slate-soft); border-color: var(--slate-border); color: var(--ink-secondary); }
 
-    /* Programming skills - Indigo theme */
-    .skill-group:nth-child(1) .tag {
-      background: linear-gradient(180deg, rgba(124, 140, 255, .18), rgba(124, 140, 255, .08));
-      border-color: rgba(124, 140, 255, .35);
-    }
-
-    /* Mobile Development skills - Magenta theme */
-    .skill-group:nth-child(2) .tag {
-      background: linear-gradient(180deg, rgba(227, 141, 252, .18), rgba(227, 141, 252, .08));
-      border-color: rgba(227, 141, 252, .35);
-    }
-
-    /* Web Development skills - Green theme */
-    .skill-group:nth-child(3) .tag {
-      background: linear-gradient(180deg, rgba(139, 233, 160, .18), rgba(139, 233, 160, .08));
-      border-color: rgba(139, 233, 160, .35);
-    }
-
-    /* Tools & Workflow skills - Muted theme */
-    .skill-group:nth-child(4) .tag {
-      background: linear-gradient(180deg, rgba(148, 163, 184, .18), rgba(148, 163, 184, .08));
-      border-color: rgba(148, 163, 184, .35);
-    }
-
-    /* ---------- Experience ---------- */
-    .xp {
+    /* ===== Experience Timeline ===== */
+    .timeline {
+      position: relative;
       display: flex;
       flex-direction: column;
       gap: 16px;
+      padding-left: 20px;
     }
 
-    .xp-item {
-      background: var(--card-strong);
-      border: 1px solid rgba(255, 255, 255, .12);
-      border-radius: var(--radius-sm);
-      padding: 16px 16px 14px;
-      transition: transform .25s ease;
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 14px;
+      bottom: 14px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--accent) 0%, var(--accent-2) 50%, var(--rail) 100%);
+      border-radius: 2px;
     }
 
-    .xp-item:hover {
-      transform: translateY(-2px);
+    .xp-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .xp-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .xp-card::before {
+      content: "";
+      position: absolute;
+      left: -20px;
+      top: 20px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--sheet-bg);
+      border: 3px solid var(--accent);
+      box-shadow: 0 0 0 3px var(--sheet-bg);
+    }
+
+    .xp-card.is-recent::before {
+      background: var(--accent);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px var(--accent-soft);
     }
 
     .xp-head {
       display: flex;
-      align-items: baseline;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 12px;
       flex-wrap: wrap;
     }
 
-    .xp-title {
+    .xp-company {
       margin: 0;
-      font-weight: 700;
-      color: #fff;
-      font-size: 18px;
-    }
-
-    .xp-meta {
-      color: var(--text-dim);
-      font-size: 14px;
+      font-size: 16px;
+      font-weight: 750;
+      color: var(--ink);
+      line-height: 1.3;
     }
 
     .xp-role {
-      color: var(--brand-2);
+      margin: 2px 0 0;
+      font-size: 13.5px;
       font-weight: 600;
+      color: var(--accent-2);
+    }
+
+    .xp-period {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      background: var(--sheet-bg);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .tech-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 9px;
+    }
+
+    .tech-badge {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    /* Project Sub-Cards */
+    .projects-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-top: 12px;
+    }
+
+    .project-box {
+      background: var(--project-bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 10px 13px;
+    }
+
+    .project-box.teal {
+      border-left-color: var(--teal);
+    }
+
+    .project-box.violet {
+      border-left-color: var(--accent-2);
+    }
+
+    .project-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 5px;
+    }
+
+    .project-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .project-link:hover {
+      text-decoration: none;
+      filter: brightness(0.95);
+    }
+
+    .impact-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      border: 1px solid var(--teal-border);
+    }
+
+    .xp-list {
+      margin: 8px 0 0;
+      padding-left: 17px;
+      color: var(--ink-secondary);
+      font-size: 13.2px;
+    }
+
+    .project-box .xp-list {
       margin-top: 4px;
     }
 
-    .xp ul {
-      margin: 10px 0 0 0;
-      padding-left: 18px;
+    .xp-list li {
+      margin: 4px 0;
+      line-height: 1.52;
     }
 
-    .xp li {
-      margin: 6px 0;
-      color: var(--text);
-    }
-
-    /* ---------- Education ---------- */
-    .edu h3 {
-      margin: 0 0 4px;
-      font-size: 16px;
-      color: #fff;
-    }
-
-    .edu .meta {
-      color: var(--text-dim);
-      font-size: 14px;
-    }
-
-    /* ---------- Footer note ---------- */
-    .footnote {
-      text-align: center;
-      color: var(--muted);
+    .xp-ref {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
       font-size: 12px;
-      margin: 18px 0 0;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
     }
 
-    /* Print friendly */
-    @media print {
-      #bg-canvas {
-        display: none;
+    .xp-ref strong {
+      color: var(--ink-secondary);
+    }
+
+    /* ===== Education Card ===== */
+    .edu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .edu-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .edu-school {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 750;
+      color: var(--ink);
+    }
+
+    .edu-degree {
+      margin: 2px 0 0;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--teal);
+    }
+
+    .edu-loc {
+      margin-top: 4px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .edu-desc {
+      margin: 10px 0 0;
+      font-size: 13.2px;
+      line-height: 1.58;
+      color: var(--ink-secondary);
+    }
+
+    /* Footer */
+    .cv-footer {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 880px) {
+      body {
+        padding: 14px 10px 36px;
       }
 
-      .wrap {
-        margin: 0;
+      .cv-inner {
+        padding: 22px 18px 20px;
+      }
+
+      .hero-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+      }
+
+      .highlights {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .cv-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .highlights {
+        grid-template-columns: 1fr;
+      }
+
+      .toolbar {
+        width: 100%;
+        justify-content: space-between;
+        border-radius: 14px;
+      }
+
+      .btn-label-hide-xs {
+        display: none;
+      }
+    }
+
+    /* ===== Print / Export A4 PDF ===== */
+    @media print {
+      @page {
+        size: A4;
+        margin: 7.5mm 9.5mm;
+      }
+
+      :root,
+      [data-theme="dark"],
+      [data-theme="light"] {
+        --outer-bg: #ffffff;
+        --sheet-bg: #ffffff;
+        --surface: #f8fafc;
+        --project-bg: #ffffff;
+        --border: #cbd5e1;
+        --border-strong: #94a3b8;
+        --ink: #0f172a;
+        --ink-secondary: #1e293b;
+        --muted: #475569;
+        --accent: #4338ca;
+        --accent-2: #6d28d9;
+        --teal: #0f766e;
+        --accent-soft: #eef2ff;
+        --accent-border: #c7d2fe;
+        --violet-soft: #f5f3ff;
+        --violet-border: #ddd6fe;
+        --teal-soft: #f0fdfa;
+        --teal-border: #99f6e4;
+        --amber-soft: #fffbeb;
+        --amber-border: #fde68a;
+        --amber-ink: #b45309;
+        --sky-soft: #f0f9ff;
+        --sky-border: #bae6fd;
+        --sky-ink: #0369a1;
+        --slate-soft: #f1f5f9;
+        --slate-border: #cbd5e1;
+        --rail: #cbd5e1;
+        --shadow-sheet: none;
+        --shadow-sm: none;
+      }
+
+      * {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .toolbar-wrap {
+        display: none !important;
       }
 
       body {
-        background: #fff;
-        color: #000;
+        padding: 0;
+        margin: 0;
+        background: #ffffff !important;
+        font-size: 8.5pt;
+        line-height: 1.34;
       }
 
-      .card,
-      .xp-item {
+      .cv-sheet {
+        max-width: 100%;
+        border: 0;
+        border-radius: 0;
         box-shadow: none;
+        overflow: visible !important;
+      }
+
+      .cv-sheet::before {
+        height: 4px;
+        border-radius: 3px;
+        margin-bottom: 7px;
+      }
+
+      .cv-inner {
+        padding: 0 2px 2px;
+      }
+
+      .hero {
+        gap: 7px;
+        padding: 10px 14px;
+        background: linear-gradient(135deg, #eef2ff 0%, #f5f3ff 55%, #ecfeff 100%);
+        border: 1px solid #c7d2fe;
+        border-radius: 10px;
+      }
+
+      .hero-top {
+        gap: 14px;
+      }
+
+      .avatar {
+        width: 64px;
+        height: 64px;
+      }
+
+      .name {
+        font-size: 17.5pt;
+      }
+
+      .headline {
+        font-size: 9.6pt;
+        margin-top: 2px;
+      }
+
+      .tagline {
+        font-size: 8.3pt;
+        margin-top: 2px;
+        line-height: 1.35;
+      }
+
+      .contact-row {
+        gap: 5px;
+      }
+
+      .contact-chip {
+        padding: 2.5px 7.5px;
+        font-size: 7.9pt;
+        background: #ffffff;
+      }
+
+      .contact-chip svg {
+        width: 11px;
+        height: 11px;
+      }
+
+      .highlights {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 6px;
+      }
+
+      .metric-pill {
+        padding: 4.5px 8px;
+        border-radius: 7px;
+        background: #ffffff;
+      }
+
+      .metric-val {
+        font-size: 9.2pt;
+      }
+
+      .metric-lbl {
+        font-size: 7.3pt;
+        line-height: 1.25;
+      }
+
+      .cv-grid {
+        grid-template-columns: 214px 1fr;
+        gap: 14px;
+        margin-top: 10px;
+      }
+
+      .sidebar {
+        gap: 10px;
+      }
+
+      .main-col {
+        gap: 7px;
+      }
+
+      .sec-head {
+        margin-bottom: 5px;
+        padding-bottom: 3.5px;
+        border-bottom: 1px solid #c7d2fe;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      .sec-head svg {
+        width: 13px;
+        height: 13px;
+      }
+
+      .sec-head h2 {
+        color: #3730a3;
+        font-size: 8.2pt;
+      }
+
+      .side-block {
+        padding: 8.5px 10px;
+        border-radius: 9px;
+      }
+
+      .edu-card {
+        padding: 7px 10px;
+        border-radius: 9px;
+      }
+
+      .edu-school {
+        font-size: 9.6pt;
+      }
+
+      .edu-degree {
+        font-size: 8.3pt;
+      }
+
+      .edu-loc {
+        margin-top: 2px;
+        font-size: 7.5pt;
+      }
+
+      .xp-card {
+        padding: 6.5px 9.5px;
+        border-radius: 9px;
+      }
+
+      .summary-text {
+        font-size: 8.1pt;
+        line-height: 1.36;
+      }
+
+      .xp-list,
+      .edu-desc {
+        font-size: 7.85pt;
+        line-height: 1.31;
+      }
+
+      .edu-desc {
+        margin-top: 4px;
+      }
+
+      .xp-list {
+        margin-top: 3px;
+        padding-left: 14px;
+      }
+
+      .xp-list li {
+        margin: 1.5px 0;
+        line-height: 1.31;
+      }
+
+      .skills-stack {
+        gap: 7px;
+      }
+
+      .skill-group h3 {
+        font-size: 7.6pt;
+        margin-bottom: 4px;
+      }
+
+      .tags {
+        gap: 4px;
+      }
+
+      .tag {
+        font-size: 7.4pt;
+        padding: 2px 5.5px;
+        border-radius: 5px;
+      }
+
+      .timeline {
+        gap: 5px;
+        padding-left: 13px;
+      }
+
+      .timeline::before {
+        left: 4px;
+      }
+
+      .xp-card::before {
+        left: -13px;
+        top: 11px;
+        width: 9px;
+        height: 9px;
+      }
+
+      .xp-head {
+        flex-wrap: nowrap;
+        gap: 8px;
+      }
+
+      .xp-company {
+        font-size: 9.6pt;
+      }
+
+      .xp-role {
+        font-size: 8.2pt;
+      }
+
+      .xp-period {
+        font-size: 7.3pt;
+        padding: 1.5px 6px;
+      }
+
+      .tech-row {
+        gap: 4px;
+        margin-top: 4px;
+      }
+
+      .tech-badge {
+        font-size: 7.1pt;
+        padding: 1px 5px;
+      }
+
+      .projects-grid {
+        gap: 4px;
+        margin-top: 5px;
+      }
+
+      .project-box {
+        padding: 4.5px 8px;
+        border-radius: 6px;
+      }
+
+      .project-head {
+        margin-bottom: 1.5px;
+        gap: 5px;
+      }
+
+      .project-title {
+        font-size: 8.5pt;
+        gap: 5px;
+      }
+
+      .project-link {
+        font-size: 7.1pt;
+        padding: 1px 5px;
+      }
+
+      .impact-badge {
+        font-size: 6.9pt;
+        padding: 1px 5.5px;
+      }
+
+      .xp-ref {
+        margin-top: 4px;
+        padding-top: 4px;
+        font-size: 7.4pt;
+      }
+
+      .xp-card,
+      .project-box,
+      .skill-group,
+      .edu-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .cv-footer {
+        margin-top: 6px;
+        padding-top: 5px;
+        font-size: 7.3pt;
       }
     }
   </style>
 </head>
 
 <body>
-  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <!-- Floating Controls -->
+  <div class="toolbar-wrap" aria-label="CV Controls">
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="Language switch">
+        <button type="button" id="btn-lang-en" data-lang="en">EN</button>
+        <button type="button" id="btn-lang-vi" data-lang="vi">VI</button>
+      </div>
+      <button type="button" class="tool-btn" id="btn-theme" aria-label="Toggle color theme">
+        <svg id="icon-theme" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+        <span id="lbl-theme">Dark</span>
+      </button>
+      <button type="button" class="tool-btn primary" id="btn-print">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9V2h12v7" />
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+          <rect x="6" y="14" width="12" height="8" />
+        </svg>
+        <span id="lbl-print">Export PDF</span>
+      </button>
+    </div>
+  </div>
 
-  <main class="wrap">
-    <!-- ===== HERO ===== -->
-    <header class="hero">
-      <div class="hero__top">
-        <div class="hero__identity">
-          <img class="avatar" src="image.png" alt="Tôn Thất Nam Giao profile photo" />
-          <div>
-            <div class="name">Tôn Thất Nam Giao</div>
-            <div class="role">IT Developer</div>
+  <!-- Main CV Sheet -->
+  <main class="cv-sheet">
+    <div class="cv-inner">
+      <!-- ===== HERO HEADER ===== -->
+      <header class="hero">
+        <div class="hero-top">
+          <div class="avatar-ring">
+            <img class="avatar" src="image.png"
+              onerror="this.onerror=null;this.src='https://giaodungcursor.github.io/MyCV/image.png';"
+              alt="Tôn Thất Nam Giao" />
+          </div>
+          <div class="hero-identity">
+            <h1 class="name">Tôn Thất Nam Giao</h1>
+            <p class="headline" data-i18n="headline"></p>
+            <p class="tagline" data-i18n="tagline"></p>
           </div>
         </div>
+
+        <div class="contact-row">
+          <div class="contact-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>45 Thuận Thiên, Hương Văn, Hương Trà, TP. Huế, Vietnam</span>
+          </div>
+          <div class="contact-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <a href="mailto:ttngiao123@gmail.com">ttngiao123@gmail.com</a>
+          </div>
+          <div class="contact-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <a href="tel:+84788599532">+84 788 599 532</a>
+          </div>
+          <div class="contact-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+              <path d="M9 18c-4.51 2-5-2-7-2" />
+            </svg>
+            <a href="https://github.com/GiaoDungCursor" target="_blank" rel="noopener">github.com/GiaoDungCursor</a>
+          </div>
+          <div class="contact-chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span><span data-i18n="dobLabel"></span>: 04/07/2004</span>
+          </div>
+        </div>
+
+        <div class="highlights">
+          <div class="metric-pill">
+            <span class="metric-val accent" data-i18n="m1Val"></span>
+            <span class="metric-lbl" data-i18n="m1Lbl"></span>
+          </div>
+          <div class="metric-pill">
+            <span class="metric-val teal">1,000+</span>
+            <span class="metric-lbl" data-i18n="m2Lbl"></span>
+          </div>
+          <div class="metric-pill">
+            <span class="metric-val">AI · Mobile · Web</span>
+            <span class="metric-lbl" data-i18n="m3Lbl"></span>
+          </div>
+          <div class="metric-pill">
+            <span class="metric-val">HUSC · ICPC</span>
+            <span class="metric-lbl" data-i18n="m4Lbl"></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- ===== TWO-COLUMN BODY ===== -->
+      <div class="cv-grid">
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+          <section class="side-block">
+            <div class="sec-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+              <h2 data-i18n="secAbout"></h2>
+            </div>
+            <p class="summary-text" data-i18n="summary"></p>
+          </section>
+
+          <section class="side-block">
+            <div class="sec-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+              <h2 data-i18n="secSkills"></h2>
+            </div>
+
+            <div class="skills-stack">
+              <div class="skill-group c-indigo">
+                <h3 data-i18n="skAi"></h3>
+                <div class="tags">
+                  <span class="tag">AI Agent Workflows</span>
+                  <span class="tag">OCR + AI Data Pipelines</span>
+                  <span class="tag" data-i18n="tagAiArch"></span>
+                  <span class="tag" data-i18n="tagAiStem"></span>
+                </div>
+              </div>
+
+              <div class="skill-group c-violet">
+                <h3 data-i18n="skMobile"></h3>
+                <div class="tags">
+                  <span class="tag">Flutter (Cross-Platform)</span>
+                  <span class="tag">App Store Deployment</span>
+                  <span class="tag">State Management</span>
+                  <span class="tag">Mobile UI/UX</span>
+                </div>
+              </div>
+
+              <div class="skill-group c-teal">
+                <h3 data-i18n="skWeb"></h3>
+                <div class="tags">
+                  <span class="tag">React + Vite</span>
+                  <span class="tag">Tailwind CSS</span>
+                  <span class="tag">JavaScript (ES6+)</span>
+                  <span class="tag">HTML5 / CSS3</span>
+                  <span class="tag">LMS &amp; Web Portals</span>
+                </div>
+              </div>
+
+              <div class="skill-group c-sky">
+                <h3 data-i18n="skBackend"></h3>
+                <div class="tags">
+                  <span class="tag">Python Backend</span>
+                  <span class="tag">RESTful API Design</span>
+                  <span class="tag">Firebase (Auth, Firestore, Realtime DB, Cloud Functions)</span>
+                  <span class="tag">Microsoft SQL Server</span>
+                </div>
+              </div>
+
+              <div class="skill-group c-amber">
+                <h3 data-i18n="skDevops"></h3>
+                <div class="tags">
+                  <span class="tag">Docker Containerization</span>
+                  <span class="tag">VPS Deployment &amp; Config</span>
+                  <span class="tag">IoT (The Things Network)</span>
+                  <span class="tag">Real-Time Dashboards</span>
+                </div>
+              </div>
+
+              <div class="skill-group c-slate">
+                <h3 data-i18n="skTools"></h3>
+                <div class="tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">Java (OOP)</span>
+                  <span class="tag">C / C++</span>
+                  <span class="tag">SQL</span>
+                  <span class="tag">Git / GitHub</span>
+                  <span class="tag">Microsoft Office</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </aside>
+
+        <!-- RIGHT MAIN COLUMN -->
+        <div class="main-col">
+          <!-- EXPERIENCE -->
+          <section>
+            <div class="sec-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+              <h2 data-i18n="secExp"></h2>
+            </div>
+
+            <div class="timeline">
+              <!-- 1. Smart Digital Transformation Co., Ltd. -->
+              <article class="xp-card is-recent">
+                <div class="xp-head">
+                  <div>
+                    <h3 class="xp-company" data-i18n="exp1Company"></h3>
+                    <div class="xp-role" data-i18n="exp1Role"></div>
+                  </div>
+                  <div class="xp-period">2026 — 11/2026</div>
+                </div>
+
+                <div class="tech-row">
+                  <span class="tech-badge">Web Platform</span>
+                  <span class="tech-badge">OCR</span>
+                  <span class="tech-badge">AI Agent</span>
+                  <span class="tech-badge">AI &amp; STEM Education</span>
+                </div>
+
+                <div class="projects-grid">
+                  <div class="project-box">
+                    <div class="project-head">
+                      <div class="project-title">
+                        <span>GATS AI Academy</span>
+                        <a class="project-link" href="https://gats.vn" target="_blank" rel="noopener">gats.vn ↗</a>
+                      </div>
+                      <span class="impact-badge" data-i18n="exp1P1Badge"></span>
+                    </div>
+                    <ul class="xp-list">
+                      <li data-i18n="exp1P1B1"></li>
+                    </ul>
+                  </div>
+
+                  <div class="project-box teal">
+                    <div class="project-head">
+                      <div class="project-title" data-i18n="exp1P2Title"></div>
+                    </div>
+                    <ul class="xp-list">
+                      <li data-i18n="exp1P2B1"></li>
+                    </ul>
+                  </div>
+
+                  <div class="project-box violet">
+                    <div class="project-head">
+                      <div class="project-title" data-i18n="exp1P3Title"></div>
+                    </div>
+                    <ul class="xp-list">
+                      <li data-i18n="exp1P3B1"></li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 2. FAA-Hue -->
+              <article class="xp-card">
+                <div class="xp-head">
+                  <div>
+                    <h3 class="xp-company">FAA-Hue</h3>
+                    <div class="xp-role">Team Lead</div>
+                  </div>
+                  <div class="xp-period">08/2025 — 2026</div>
+                </div>
+
+                <div class="tech-row">
+                  <span class="tech-badge">Flutter</span>
+                  <span class="tech-badge">Firebase</span>
+                  <span class="tech-badge">Python</span>
+                  <span class="tech-badge">Docker</span>
+                  <span class="tech-badge">VPS</span>
+                  <span class="tech-badge">AI</span>
+                </div>
+
+                <div class="projects-grid">
+                  <div class="project-box teal">
+                    <div class="project-head">
+                      <div class="project-title">
+                        <span>FitBeast</span>
+                        <a class="project-link"
+                          href="https://apps.apple.com/us/app/ai-home-workout-gym-fitbeast/id6758308063?l=vi"
+                          target="_blank" rel="noopener">App Store ↗</a>
+                      </div>
+                      <span class="impact-badge" data-i18n="exp2P1Badge"></span>
+                    </div>
+                    <ul class="xp-list">
+                      <li data-i18n="exp2P1B1"></li>
+                      <li data-i18n="exp2P1B2"></li>
+                    </ul>
+                  </div>
+
+                  <div class="project-box violet">
+                    <div class="project-head">
+                      <div class="project-title">
+                        <span>Set up Smart Speaker Connect</span>
+                        <a class="project-link"
+                          href="https://apps.apple.com/us/app/set-up-smart-speaker-connect/id6768385470?l=vi"
+                          target="_blank" rel="noopener">App Store ↗</a>
+                      </div>
+                      <span class="impact-badge" data-i18n="exp2P2Badge"></span>
+                    </div>
+                    <ul class="xp-list">
+                      <li data-i18n="exp2P2B1"></li>
+                      <li data-i18n="exp2P2B2"></li>
+                    </ul>
+                  </div>
+
+                  <div class="project-box">
+                    <div class="project-head">
+                      <div class="project-title" data-i18n="exp2P3Title"></div>
+                    </div>
+                    <ul class="xp-list">
+                      <li data-i18n="exp2P3B1"></li>
+                      <li data-i18n="exp2P3B2"></li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="xp-ref">
+                  <strong data-i18n="refLabel"></strong>
+                  <span>HR - Mrs. Tam ·</span>
+                  <a href="https://www.facebook.com/tam.lethithanh.96930" target="_blank"
+                    rel="noopener">facebook.com/tam.lethithanh.96930</a>
+                </div>
+              </article>
+
+              <!-- 3. HueTronics -->
+              <article class="xp-card">
+                <div class="xp-head">
+                  <div>
+                    <h3 class="xp-company">HueTronics</h3>
+                    <div class="xp-role" data-i18n="exp3Role"></div>
+                  </div>
+                  <div class="xp-period">03/2025 — 08/2025</div>
+                </div>
+
+                <div class="tech-row">
+                  <span class="tech-badge">React</span>
+                  <span class="tech-badge">Firebase</span>
+                  <span class="tech-badge">IoT · TTN</span>
+                </div>
+
+                <ul class="xp-list">
+                  <li data-i18n="exp3B1"></li>
+                  <li data-i18n="exp3B2"></li>
+                  <li data-i18n="exp3B3"></li>
+                </ul>
+
+                <div class="xp-ref">
+                  <strong data-i18n="refLabel"></strong>
+                  <span>Project Manager - Mr. Phong · 098****820</span>
+                </div>
+              </article>
+
+              <!-- 4. Ari -->
+              <article class="xp-card">
+                <div class="xp-head">
+                  <div>
+                    <h3 class="xp-company">Ari</h3>
+                    <div class="xp-role" data-i18n="exp4Role"></div>
+                  </div>
+                  <div class="xp-period">02/2024 — 03/2024</div>
+                </div>
+
+                <div class="tech-row">
+                  <span class="tech-badge">React (Vite)</span>
+                  <span class="tech-badge">Tailwind CSS</span>
+                </div>
+
+                <ul class="xp-list">
+                  <li data-i18n="exp4B1"></li>
+                  <li data-i18n="exp4B2"></li>
+                </ul>
+
+                <div class="xp-ref">
+                  <strong data-i18n="refLabel"></strong>
+                  <span>Project Manager - Mr. Duc ·</span>
+                  <a href="https://www.facebook.com/langphongmtb" target="_blank"
+                    rel="noopener">facebook.com/langphongmtb</a>
+                </div>
+              </article>
+
+              <!-- 5. Geneat Software -->
+              <article class="xp-card">
+                <div class="xp-head">
+                  <div>
+                    <h3 class="xp-company">Geneat Software</h3>
+                    <div class="xp-role" data-i18n="exp5Role"></div>
+                  </div>
+                  <div class="xp-period">11/2023 — 02/2024</div>
+                </div>
+
+                <div class="tech-row">
+                  <span class="tech-badge">Flutter</span>
+                  <span class="tech-badge">REST API</span>
+                  <span class="tech-badge">AI-Assisted Dev</span>
+                </div>
+
+                <ul class="xp-list">
+                  <li data-i18n="exp5B1"></li>
+                  <li data-i18n="exp5B2"></li>
+                  <li data-i18n="exp5B3"></li>
+                </ul>
+              </article>
+            </div>
+          </section>
+
+          <!-- EDUCATION -->
+          <section>
+            <div class="sec-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+              <h2 data-i18n="secEdu"></h2>
+            </div>
+
+            <article class="edu-card">
+              <div class="edu-head">
+                <div>
+                  <h3 class="edu-school" data-i18n="eduSchool"></h3>
+                  <div class="edu-degree" data-i18n="eduDegree"></div>
+                </div>
+                <div class="xp-period">09/2022 — 09/2026</div>
+              </div>
+              <div class="edu-loc">77 Nguyễn Huệ, TP. Huế, Thừa Thiên Huế</div>
+              <p class="edu-desc" data-i18n="eduDesc"></p>
+            </article>
+          </section>
+        </div>
       </div>
-      <div class="contact">
-        <div class="pill">45 Thuận Thiên, Hương Văn, Hương Trà, Thành Phố Huế, Vietnam</div>
-        <div class="pill"><a href="mailto:ttngiao123@gmail.com">ttngiao123@gmail.com</a></div>
-        <div class="pill"><a href="tel:+84788599532">+84 788 599 532</a></div>
-        <div class="pill"><a href="https://github.com/GiaoDungCursor" target="_blank"
-            rel="noopener">github.com/GiaoDungCursor</a></div>
-        <div class="pill">Date of Birth: 04/07/2004</div>
-      </div>
-    </header>
 
-    <!-- ===== GRID ===== -->
-    <section class="grid">
-      <!-- LEFT COLUMN -->
-      <aside class="left">
-        <!-- Summary -->
-        <section class="card summary">
-          <div class="section-title">
-            <h2>Introduce</h2>
-          </div>
-          <div class="rule"></div>
-          <p>Final-year student at Hue University of Sciences with hands-on experience in mobile and backend
-            development. Built and deployed real-world applications, including a Flutter-based fitness app published on
-            the App Store. Interested in Flutter, backend systems, and AI-powered applications, with a strong focus on
-            building scalable and practical solutions.</p>
-        </section>
-
-        <!-- Skills -->
-        <section class="card">
-          <div class="section-title">
-            <h2>Skills</h2>
-          </div>
-          <div class="rule"></div>
-
-          <div class="skills-grid">
-            <div class="skill-group">
-              <h3>AI-Assisted Development</h3>
-              <div class="tags">
-                <span class="tag">AI Agent tools for end-to-end development</span>
-                <span class="tag dim">Code generation and debugging</span>
-                <span class="tag">Rapid prototyping</span>
-                <span class="tag dim">System design and UI/UX support</span>
-                <span class="tag">AI-assisted architecture decisions</span>
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <h3>Programming Languages</h3>
-              <div class="tags">
-                <span class="tag">Java (OOP, file handling)</span>
-                <span class="tag">Python (backend, API design)</span>
-                <span class="tag dim">C/C++ (OOP, structs, pointers)</span>
-                <span class="tag">SQL (Microsoft SQL Server)</span>
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <h3>Mobile Development</h3>
-              <div class="tags">
-                <span class="tag">Flutter (cross-platform, App Store deployment)</span>
-                <span class="tag">State management and API integration</span>
-                <span class="tag dim">UI design implementation</span>
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <h3>Web Development</h3>
-              <div class="tags">
-                <span class="tag">JavaScript, HTML, CSS</span>
-                <span class="tag">React + Vite</span>
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <h3>Backend & APIs</h3>
-              <div class="tags">
-                <span class="tag">RESTful API design</span>
-                <span class="tag">Python backend systems</span>
-                <span class="tag dim">Firebase Auth, Firestore</span>
-                <span class="tag dim">Realtime Database, Cloud Functions</span>
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <h3>DevOps & Deployment</h3>
-              <div class="tags">
-                <span class="tag">Docker containerization</span>
-                <span class="tag">VPS deployment</span>
-                <span class="tag dim">Server configuration</span>
-                <span class="tag dim">Scalable deployment basics</span>
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <h3>Other Technologies</h3>
-              <div class="tags">
-                <span class="tag">IoT with The Things Network (TTN)</span>
-                <span class="tag">Real-time data dashboards</span>
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <h3>Tools</h3>
-              <div class="tags">
-                <span class="tag">Git / GitHub</span>
-                <span class="tag dim">Microsoft Office</span>
-              </div>
-            </div>
-          </div>
-        </section>
-      </aside>
-
-      <!-- RIGHT COLUMN -->
-      <section class="right">
-        <!-- Experience -->
-        <section class="card">
-          <div class="section-title">
-            <h2>Experience</h2>
-          </div>
-          <div class="rule"></div>
-
-          <div class="xp">
-            <article class="xp-item">
-              <div class="xp-head">
-                <h3 class="xp-title">Geneat Software</h3>
-                <div class="xp-meta">Mobile App Intern · 09/11/2023 — 10/02/2024</div>
-              </div>
-              <div class="xp-role">Flutter</div>
-              <ul>
-                <li>Contributed to the development of a Flutter-based mobile application for NMD Group.</li>
-                <li>Identified and fixed bugs, improving application stability and performance.</li>
-                <li>Optimized JSON data handling for efficient client-server communication.</li>
-                <li>Developed and integrated APIs with backend services.</li>
-                <li>Performed testing and quality assurance to ensure application reliability.</li>
-                <li>Integrated AI Agent tools into workflow for code generation, debugging, and rapid prototyping.</li>
-                <li>Applied AI-assisted development to optimize features and reduce development time.</li>
-              </ul>
-            </article>
-
-            <article class="xp-item">
-              <div class="xp-head">
-                <h3 class="xp-title">Ari</h3>
-                <div class="xp-meta">Web Developer Trainee · 10/02/2024 — 07/03/2024</div>
-              </div>
-              <div class="xp-role">Tailwind CSS · React (Vite)</div>
-              <ul>
-                <li>Received training in Tailwind CSS and Vite React.</li>
-                <li>Developed multiple demo websites utilizing these technologies.</li>
-                <li>Gained hands-on experience working closely with a design team to bring creative concepts to life.</li>
-              </ul>
-              <p style="margin:10px 0 0;color:var(--text-dim);">Reference: Project Manager - Mr. Duc -
-                <a href="https://www.facebook.com/langphongmtb" target="_blank" rel="noopener"
-                  style="color:var(--text);">facebook.com/langphongmtb</a>
-              </p>
-            </article>
-
-            <article class="xp-item">
-              <div class="xp-head">
-                <h3 class="xp-title">HueTronics</h3>
-                <div class="xp-meta">Web Developer Intern · 17/03/2025 — 01/08/2025</div>
-              </div>
-              <div class="xp-role">React · Firebase · IoT</div>
-              <ul>
-                <li>Developed a web-based IoT monitoring system using React and Firebase.</li>
-                <li>Built real-time dashboards to visualize sensor data (temperature, humidity, pH) via TTN.</li>
-                <li>Implemented device management features (CRUD, configuration).</li>
-                <li>Designed access control and device sharing using Firebase Auth and Firestore security rules.</li>
-                <li>Created reusable components and services for TTN and Firebase integration.</li>
-              </ul>
-              <p style="margin:10px 0 0;color:var(--text-dim);">Reference: Project Manager - Mr. Phong - 098****820
-              </p>
-            </article>
-
-            <article class="xp-item">
-              <div class="xp-head">
-                <h3 class="xp-title">FAA-Hue</h3>
-                <div class="xp-meta">Team Lead · 01/08/2025 — Present</div>
-              </div>
-              <div class="xp-role">Flutter · Firebase · AI</div>
-              <ul>
-                <li><strong>FitBeast</strong> -
-                  <a href="https://apps.apple.com/us/app/ai-home-workout-gym-fitbeast/id6758308063?l=vi"
-                    target="_blank" rel="noopener" style="color:var(--text);">App Store link</a>
-                </li>
-                <li>Led a 3-member team to develop and deploy a cross-platform gym mobile app using Flutter.</li>
-                <li>Designed and implemented workout tracking, video guidance, and Firebase backend integration.</li>
-                <li>Built an AI-powered fitness assistant for personalized recommendations.</li>
-                <li>Managed task allocation, code reviews, and project architecture.</li>
-                <li>Integrated Firebase services (Authentication, Firestore, Cloud Functions) for scalability.</li>
-                <li>Successfully published on App Store with 1,000+ downloads.</li>
-                <li><strong>Pyroid:</strong> Built a Flutter-based mobile IDE for writing and executing Python code.</li>
-                <li>Designed remote code execution where Python code is sent to backend server for execution.</li>
-                <li>Used Docker to sandbox execution environments and deployed backend on VPS.</li>
-                <li>Implemented API-based communication between mobile client and backend.</li>
-                <li><strong>ShadowBan:</strong> Developed a content analysis tool for moderation risk evaluation.</li>
-                <li>Applied text processing to detect sensitive or policy-related content and provide real-time feedback.
-                </li>
-              </ul>
-              <p style="margin:10px 0 0;color:var(--text-dim);">Reference: HR - Mrs Tam -
-                <a href="https://www.facebook.com/tam.lethithanh.96930" target="_blank" rel="noopener"
-                  style="color:var(--text);">facebook.com/tam.lethithanh.96930</a>
-              </p>
-            </article>
-          </div>
-        </section>
-
-        <!-- Education -->
-        <section class="card edu">
-          <div class="section-title">
-            <h2>Education</h2>
-          </div>
-          <div class="rule"></div>
-          <h3>University of Science / Bachelor of Science</h3>
-          <div class="meta">Sep 2022 — Sep 2026 · 77 Nguyen Hue, Thua Thien Hue</div>
-          <p style="margin-top:8px;color:var(--text-dim);">
-            Currently a final-year student with a strong passion for software development. Actively participated in
-            competitive programming (ICPC HUSC) and various technical workshops. Engaged in social and team activities
-            to strengthen collaboration and leadership skills. Relevant coursework: Software Engineering, Database
-            Systems, Mobile App Development.
-          </p>
-        </section>
-      </section>
-    </section>
-
-    <div class="footnote">Tôn Thất Nam Giao - IT Developer</div>
+      <footer class="cv-footer">
+        <span>Tôn Thất Nam Giao — Curriculum Vitae</span>
+        <span class="mono">github.com/GiaoDungCursor</span>
+      </footer>
+    </div>
   </main>
 
-  <!-- ===== Tiny JS Background (subtle particle field) ===== -->
   <script>
     (function () {
-      const c = document.getElementById('bg-canvas');
-      const ctx = c.getContext('2d');
-      let w, h, dpr = Math.max(1, window.devicePixelRatio || 1);
-      const N = 70;             // particle count (keep small = smooth)
-      const R = 90;             // link radius
-      const P = [];
+      const I18N = {
+        en: {
+          pageTitle: "Tôn Thất Nam Giao — Software Engineer CV",
+          headline: "Software Engineer · Mobile, Full-Stack & AI Developer",
+          tagline: "Building cross-platform mobile apps, scalable web platforms, OCR + AI Agent automation, and practical AI/STEM curricula.",
+          dobLabel: "DOB",
+          m1Val: "2+ Years",
+          m1Lbl: "Practical Experience",
+          m2Lbl: "App Store Downloads · 2 Published Apps",
+          m3Lbl: "Full-Cycle Product Delivery",
+          m4Lbl: "Competitive Programming & CS",
+          secAbout: "About",
+          summary:
+            "Software Engineer from Hue University of Sciences (HUSC) with hands-on experience building mobile applications, full-stack web platforms, backend systems, and AI-powered automation tools. Proven ability to ship real-world products—including leading a Flutter fitness app to 1,000+ App Store downloads, building the GATS AI Academy web platform (gats.vn), developing internal OCR + AI Agent data-entry tools, and designing AI & STEM training curricula.",
+          secSkills: "Technical Skills",
+          skAi: "AI & Automation",
+          tagAiArch: "AI-Assisted Architecture & Prototyping",
+          tagAiStem: "AI & STEM Curriculum Design",
+          skMobile: "Mobile Development",
+          skWeb: "Web Development",
+          skBackend: "Backend & Databases",
+          skDevops: "DevOps & IoT",
+          skTools: "Languages & Tools",
+          secExp: "Work Experience",
+          exp1Company: "Smart Digital Transformation Co., Ltd.",
+          exp1Role: "Software & AI Solutions Developer",
+          exp1P1Badge: "Production Web",
+          exp1P1B1:
+            "Built and launched the official web platform gats.vn for GATS AI Academy, delivering course presentation, program information, and an online learning experience.",
+          exp1P2Title: "Internal OCR & AI Agent Automation Tools",
+          exp1P2B1:
+            "Developed internal automation tools combining document OCR scanning with AI Agents to extract, process, and automate structured data entry, reducing manual effort and errors.",
+          exp1P3Title: "AI & STEM Training Curriculum Research & Design",
+          exp1P3B1:
+            "Researched practical AI applications and designed structured training curricula, lesson roadmaps, and hands-on learning content for AI and STEM courses.",
+          exp2P1Badge: "App Store · 1,000+ Downloads",
+          exp2P1B1:
+            "Led a 3-member team to architect, develop, and publish a cross-platform Flutter gym & home workout app; managed task allocation and code reviews.",
+          exp2P1B2:
+            "Built workout tracking, video guidance, an AI-powered fitness assistant for personalized recommendations, and scalable Firebase backend (Auth, Firestore, Cloud Functions).",
+          exp2P2Badge: "Published on App Store",
+          exp2P2B1:
+            "Developed and published a smart speaker setup and control mobile app supporting multi-brand devices (JBL, Sonos, Bose, Amazon Echo).",
+          exp2P2B2:
+            "Built intuitive device discovery, network configuration, and media playback controls for seamless music streaming and audiovisual entertainment.",
+          exp2P3Title: "Pyroid — Mobile Python IDE",
+          exp2P3B1:
+            "Built a Flutter mobile IDE with remote Python code execution via backend REST APIs.",
+          exp2P3B2:
+            "Sandboxed execution environments with Docker containers and deployed the backend server on VPS.",
+          exp3Role: "Web Developer Intern",
+          exp3B1:
+            "Developed a web-based IoT monitoring system using React and Firebase.",
+          exp3B2:
+            "Built real-time dashboards visualizing sensor telemetry (temperature, humidity, pH) via The Things Network (TTN).",
+          exp3B3:
+            "Implemented device management (CRUD, configuration), reusable TTN/Firebase services, and access control/device sharing via Firebase Auth & Firestore security rules.",
+          exp4Role: "Web Developer Trainee",
+          exp4B1:
+            "Trained in Tailwind CSS and React (Vite), building multiple responsive demo websites.",
+          exp4B2:
+            "Collaborated closely with the design team to translate visual concepts into clean front-end implementations.",
+          exp5Role: "Mobile App Intern",
+          exp5B1:
+            "Contributed to developing a Flutter mobile application for NMD Group, diagnosing and fixing bugs to improve stability and performance.",
+          exp5B2:
+            "Optimized JSON handling for client-server communication, integrated backend APIs, and performed QA testing.",
+          exp5B3:
+            "Integrated AI Agent tools into development workflows for code generation, debugging, and rapid prototyping.",
+          refLabel: "Reference:",
+          secEdu: "Education",
+          eduSchool: "Hue University of Sciences (HUSC)",
+          eduDegree: "Bachelor of Science in Information Technology",
+          eduDesc:
+            "Actively participated in competitive programming (ICPC HUSC), technical workshops, and collaborative team activities to strengthen leadership and problem-solving. Relevant coursework: Software Engineering, Database Systems, Mobile App Development.",
+          btnThemeDark: "Dark",
+          btnThemeLight: "Light",
+          btnPrint: "Export PDF"
+        },
+        vi: {
+          pageTitle: "Tôn Thất Nam Giao — CV Kỹ sư Phần mềm",
+          headline: "Kỹ sư Phần mềm · Lập trình Mobile, Web & Ứng dụng AI",
+          tagline: "Phát triển ứng dụng di động đa nền tảng, hệ thống web, công cụ tự động hóa OCR + AI Agent và thiết kế đào tạo AI / STEM.",
+          dobLabel: "Ngày sinh",
+          m1Val: "2+ Năm",
+          m1Lbl: "Kinh nghiệm thực chiến",
+          m2Lbl: "Lượt tải App Store · 2 App phát hành",
+          m3Lbl: "Triển khai sản phẩm trọn chu trình",
+          m4Lbl: "Lập trình thi đấu & Nền tảng CS",
+          secAbout: "Giới thiệu",
+          summary:
+            "Kỹ sư phần mềm từ Trường Đại học Khoa học Huế (HUSC) với kinh nghiệm thực chiến trong phát triển ứng dụng di động, nền tảng web full-stack, hệ thống backend và tự động hóa ứng dụng AI. Đã trực tiếp xây dựng và vận hành nhiều sản phẩm thực tế: dẫn dắt đội ngũ phát hành ứng dụng Flutter đạt hơn 1.000 lượt tải trên App Store, xây dựng website GATS AI Academy (gats.vn), phát triển công cụ nội bộ kết hợp OCR và AI Agent để tự động hóa nhập liệu, cùng nghiên cứu & thiết kế chương trình đào tạo AI, STEM.",
+          secSkills: "Kỹ năng chuyên môn",
+          skAi: "AI & Tự động hóa",
+          tagAiArch: "Thiết kế kiến trúc & Tạo mẫu nhanh với AI",
+          tagAiStem: "Thiết kế giáo trình AI & STEM",
+          skMobile: "Phát triển Di động",
+          skWeb: "Phát triển Web",
+          skBackend: "Backend & Cơ sở dữ liệu",
+          skDevops: "DevOps & IoT",
+          skTools: "Ngôn ngữ & Công cụ",
+          secExp: "Kinh nghiệm làm việc",
+          exp1Company: "Công ty TNHH Chuyển đổi số Thông minh",
+          exp1Role: "Lập trình viên & Phát triển Giải pháp AI",
+          exp1P1Badge: "Sản phẩm thực tế",
+          exp1P1B1:
+            "Xây dựng và triển khai website chính thức gats.vn cho GATS AI Academy, phục vụ giới thiệu khóa học, thông tin chương trình và trải nghiệm đào tạo AI thực chiến.",
+          exp1P2Title: "Công cụ nội bộ OCR kết hợp AI Agent nhập liệu",
+          exp1P2B1:
+            "Phát triển các công cụ nội bộ kết hợp quét OCR văn bản với AI Agent nhằm trích xuất thông tin có cấu trúc và tự động hóa quy trình nhập liệu, giảm thiểu thao tác thủ công và sai sót.",
+          exp1P3Title: "Nghiên cứu & Thiết kế Chương trình Đào tạo AI, STEM",
+          exp1P3B1:
+            "Nghiên cứu ứng dụng AI thực tiễn và thiết kế lộ trình, giáo trình, nội dung đào tạo thực hành cho các khóa học về AI và STEM.",
+          exp2P1Badge: "App Store · 1.000+ lượt tải",
+          exp2P1B1:
+            "Dẫn dắt nhóm 3 thành viên kiến trúc, phát triển và phát hành ứng dụng tập luyện Flutter đa nền tảng; quản lý phân công công việc và review mã nguồn.",
+          exp2P1B2:
+            "Xây dựng tính năng theo dõi buổi tập, video hướng dẫn, trợ lý AI gợi ý bài tập cá nhân hóa và hệ thống backend Firebase (Auth, Firestore, Cloud Functions).",
+          exp2P2Badge: "Đã phát hành App Store",
+          exp2P2B1:
+            "Phát triển và phát hành ứng dụng thiết lập, kết nối và điều khiển loa thông minh đa thương hiệu (JBL, Sonos, Bose, Amazon Echo).",
+          exp2P2B2:
+            "Xây dựng luồng tìm kiếm thiết bị, cấu hình mạng và giao diện điều khiển phát nhạc, nội dung giải trí trực quan, dễ sử dụng.",
+          exp2P3Title: "Pyroid — IDE Python trên Di động",
+          exp2P3B1:
+            "Xây dựng IDE lập trình Python trên nền tảng Flutter hỗ trợ thực thi mã nguồn từ xa thông qua REST API.",
+          exp2P3B2:
+            "Cô lập môi trường thực thi bằng Docker container và triển khai backend server trên VPS.",
+          exp3Role: "Thực tập sinh Lập trình Web",
+          exp3B1:
+            "Phát triển hệ thống web giám sát thiết bị IoT bằng React và Firebase.",
+          exp3B2:
+            "Xây dựng dashboard thời gian thực trực quan hóa dữ liệu cảm biến (nhiệt độ, độ ẩm, pH) thông qua The Things Network (TTN).",
+          exp3B3:
+            "Triển khai quản lý thiết bị (CRUD, cấu hình), module dùng chung cho TTN/Firebase và phân quyền chia sẻ thiết bị với Firebase Auth & Firestore security rules.",
+          exp4Role: "Thực tập sinh Đào tạo Web",
+          exp4B1:
+            "Được đào tạo bài bản về Tailwind CSS và React (Vite), xây dựng nhiều website demo chuẩn giao diện.",
+          exp4B2:
+            "Phối hợp chặt chẽ với đội ngũ thiết kế để chuyển hóa ý tưởng sáng tạo thành sản phẩm front-end mượt mà.",
+          exp5Role: "Thực tập sinh Lập trình Mobile",
+          exp5B1:
+            "Tham gia phát triển ứng dụng di động Flutter cho NMD Group, phân tích và sửa lỗi giúp nâng cao độ ổn định và hiệu năng.",
+          exp5B2:
+            "Tối ưu xử lý dữ liệu JSON giữa client và server, tích hợp backend API và kiểm thử chất lượng (QA).",
+          exp5B3:
+            "Ứng dụng công cụ AI Agent vào quy trình làm việc để sinh mã, gỡ lỗi và dựng nguyên mẫu nhanh chóng.",
+          refLabel: "Người tham chiếu:",
+          secEdu: "Học vấn",
+          eduSchool: "Trường Đại học Khoa học – Đại học Huế (HUSC)",
+          eduDegree: "Cử nhân Khoa học · Công nghệ Thông tin",
+          eduDesc:
+            "Tích cực tham gia lập trình thi đấu (ICPC HUSC), các hội thảo chuyên đề kỹ thuật và hoạt động đội nhóm để rèn luyện tư duy thuật toán và kỹ năng dẫn dắt. Môn học tiêu biểu: Công nghệ phần mềm, Hệ quản trị cơ sở dữ liệu, Phát triển ứng dụng di động.",
+          btnThemeDark: "Tối",
+          btnThemeLight: "Sáng",
+          btnPrint: "Xuất PDF"
+        }
+      };
 
-      function resize() {
-        w = c.width = innerWidth * dpr;
-        h = c.height = innerHeight * dpr;
-        c.style.width = innerWidth + 'px';
-        c.style.height = innerHeight + 'px';
+      const root = document.documentElement;
+      const btnEn = document.getElementById("btn-lang-en");
+      const btnVi = document.getElementById("btn-lang-vi");
+      const btnTheme = document.getElementById("btn-theme");
+      const lblTheme = document.getElementById("lbl-theme");
+      const iconTheme = document.getElementById("icon-theme");
+      const btnPrint = document.getElementById("btn-print");
+      const lblPrint = document.getElementById("lbl-print");
+
+      let currentLang = "en";
+      let currentTheme = "light";
+
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get("lang");
+      if (urlLang === "vi" || urlLang === "en") {
+        currentLang = urlLang;
+      } else {
+        try {
+          const savedLang = localStorage.getItem("cv_lang");
+          if (savedLang === "vi" || savedLang === "en") currentLang = savedLang;
+          const savedTheme = localStorage.getItem("cv_theme");
+          if (savedTheme === "dark" || savedTheme === "light") currentTheme = savedTheme;
+        } catch (e) {}
       }
-      window.addEventListener('resize', resize);
-      resize();
 
-      function rnd(a, b) { return a + Math.random() * (b - a); }
+      function applyLanguage(lang) {
+        currentLang = lang;
+        const dict = I18N[lang] || I18N.en;
+        document.documentElement.lang = lang;
+        document.title = dict.pageTitle;
 
-      for (let i = 0; i < N; i++) {
-        P.push({
-          x: rnd(0, w), y: rnd(0, h),
-          vx: rnd(-0.25, 0.25), vy: rnd(-0.25, 0.25),
-          r: rnd(1.2, 2.0)
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key] !== undefined) {
+            el.textContent = dict[key];
+          }
         });
+
+        btnEn.classList.toggle("active", lang === "en");
+        btnVi.classList.toggle("active", lang === "vi");
+        lblPrint.textContent = dict.btnPrint;
+        updateThemeLabel();
+
+        try {
+          localStorage.setItem("cv_lang", lang);
+        } catch (e) {}
       }
 
-      let mx = -9999, my = -9999; // mouse
-      window.addEventListener('mousemove', e => {
-        const rect = c.getBoundingClientRect();
-        mx = (e.clientX - rect.left) * dpr; my = (e.clientY - rect.top) * dpr;
+      function updateThemeLabel() {
+        const dict = I18N[currentLang] || I18N.en;
+        if (currentTheme === "dark") {
+          lblTheme.textContent = dict.btnThemeLight;
+          iconTheme.innerHTML =
+            '<circle cx="12" cy="12" r="5"></circle>' +
+            '<line x1="12" y1="1" x2="12" y2="3"></line>' +
+            '<line x1="12" y1="21" x2="12" y2="23"></line>' +
+            '<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>' +
+            '<line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>' +
+            '<line x1="1" y1="12" x2="3" y2="12"></line>' +
+            '<line x1="21" y1="12" x2="23" y2="12"></line>' +
+            '<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>' +
+            '<line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+        } else {
+          lblTheme.textContent = dict.btnThemeDark;
+          iconTheme.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+        }
+      }
+
+      function applyTheme(theme) {
+        currentTheme = theme;
+        root.setAttribute("data-theme", theme);
+        updateThemeLabel();
+        try {
+          localStorage.setItem("cv_theme", theme);
+        } catch (e) {}
+      }
+
+      btnEn.addEventListener("click", function () {
+        applyLanguage("en");
       });
-      window.addEventListener('mouseleave', () => { mx = -9999; my = -9999; });
+      btnVi.addEventListener("click", function () {
+        applyLanguage("vi");
+      });
+      btnTheme.addEventListener("click", function () {
+        applyTheme(currentTheme === "light" ? "dark" : "light");
+      });
+      btnPrint.addEventListener("click", function () {
+        window.print();
+      });
 
-      function step() {
-        ctx.clearRect(0, 0, w, h);
-
-        // draw links
-        for (let i = 0; i < N; i++) {
-          const a = P[i];
-          a.x += a.vx; a.y += a.vy;
-
-          // gentle wrap
-          if (a.x < 0) a.x += w; if (a.x > w) a.x -= w;
-          if (a.y < 0) a.y += h; if (a.y > h) a.y -= h;
-
-          // mouse slight attraction
-          const dxm = a.x - mx, dym = a.y - my;
-          const dm = Math.hypot(dxm, dym);
-          if (dm < R * 1.2) {
-            a.vx -= dxm * 0.00002;
-            a.vy -= dym * 0.00002;
-          }
-
-          // nodes
-          ctx.beginPath();
-          ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(226, 232, 255, .35)';
-          ctx.fill();
-        }
-
-        // links second pass (avoid double work inside i loop)
-        for (let i = 0; i < N; i++) {
-          for (let j = i + 1; j < N; j++) {
-            const dx = P[i].x - P[j].x, dy = P[i].y - P[j].y;
-            const dist = Math.hypot(dx, dy);
-            if (dist < R) {
-              const alpha = (1 - dist / R) * 0.25;
-              const g = ctx.createLinearGradient(P[i].x, P[i].y, P[j].x, P[j].y);
-              g.addColorStop(0, `rgba(124,140,255, ${alpha})`);
-              g.addColorStop(1, `rgba(227,141,252, ${alpha})`);
-              ctx.strokeStyle = g;
-              ctx.lineWidth = 1 * dpr;
-              ctx.beginPath();
-              ctx.moveTo(P[i].x, P[i].y);
-              ctx.lineTo(P[j].x, P[j].y);
-              ctx.stroke();
-            }
-          }
-        }
-
-        requestAnimationFrame(step);
-      }
-      step();
+      applyTheme(currentTheme);
+      applyLanguage(currentLang);
     })();
   </script>
 </body>
